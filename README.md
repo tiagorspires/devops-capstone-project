@@ -1,5 +1,15 @@
 # DevOps Capstone Template
 
+# devops-capstone-project
+
+## Project Description
+
+This project implements a RESTful Customer Accounts microservice as part of the IBM DevOps Capstone Project.
+
+The service provides CRUD and list operations for managing customer accounts using Python, Flask, and PostgreSQL.
+
+The project applies Agile planning, Test-Driven Development (TDD), continuous integration with GitHub Actions, secure coding practices, Docker containerization, Kubernetes deployment, and continuous delivery with Tekton.
+
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
 
