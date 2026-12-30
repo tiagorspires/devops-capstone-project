@@ -1,5 +1,7 @@
 # DevOps Capstone Template
 
+![Build Status](https://github.com/tiagorspires/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 # devops-capstone-project
 
 ## Project Description

@@ -143,7 +143,7 @@ class TestAccountService(TestCase):
             resp.status_code,
             status.HTTP_404_NOT_FOUND
         )
-        
+
     def test_method_not_allowed(self):
         """It should return 405 for an unsupported HTTP method"""
         resp = self.client.patch(f"{BASE_URL}/1")
@@ -156,7 +156,6 @@ class TestAccountService(TestCase):
         data = resp.get_json()
         self.assertEqual(data["error"], "Method not Allowed")
 
-    
     def test_update_account(self):
         """It should Update an existing Account"""
         test_account = AccountFactory()
@@ -217,7 +216,6 @@ class TestAccountService(TestCase):
             status.HTTP_404_NOT_FOUND
         )
 
-
     def test_delete_account_not_found(self):
         """It should return 204 for a nonexistent Account"""
         resp = self.client.delete(f"{BASE_URL}/0")
@@ -228,7 +226,6 @@ class TestAccountService(TestCase):
         )
 
         self.assertEqual(resp.data, b"")
-
 
     def test_get_account_list(self):
         """It should Get a list of Accounts"""
@@ -241,11 +238,11 @@ class TestAccountService(TestCase):
         data = resp.get_json()
         self.assertEqual(len(data), 5)
 
-
     def test_get_empty_account_list(self):
         """It should Get an empty list of Accounts"""
         resp = self.client.get(BASE_URL)
 
         self.assertEqual(resp.status_code, status.HTTP_200_OK)
         self.assertEqual(resp.get_json(), [])
-        
+
+
